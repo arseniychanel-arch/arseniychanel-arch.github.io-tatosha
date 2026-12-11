@@ -1,0 +1,42 @@
+@font-face {
+    font-family: 'fonte';
+    src: url('vgafixr.fon');
+    font-style: normal;
+    font-weight: normal;
+}
+
+body {
+    background-color: black;
+    overflow: hidden;
+    
+}
+
+button {
+    background: none;   /* убирает серый фон */
+    border: none;       /* убирает рамку */
+    padding: 0;         /* убирает внутренние отступы */
+    cursor: pointer;
+}
+
+#ribka {
+    position: absolute;
+    height: 15%;
+    width: 10%;
+    left: 40%;
+    top: 40%;
+    
+}
+
+#ribka img{
+    
+    
+    
+}
+
+p {
+    color: white;
+    font-family: 'fonte';
+    position: absolute;
+    left: 60%;
+    top: 60%;
+}
