@@ -1,0 +1,9 @@
+body {
+    background-image: url("images/outside.jpg");
+    background-size: cover;
+}
+
+p{
+    color: red;
+    font-size: 400%;
+}

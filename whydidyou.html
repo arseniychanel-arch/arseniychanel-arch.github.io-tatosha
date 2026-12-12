@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>why</title>
+    <link rel="stylesheet" href="whydidyou.css">
+</head>
+<body>
+    <a id="mail1" href="outside.html">
+        <img src="images/mail (2).png" alt="">
+    </a>
+    <p id="codescreen"></p>
+
+    <!-- Общий контейнер связывает гифку и кнопки намертво -->
+    <div class="keypad-container">
+        <img class="keypad" src="gif/keypad.gif" alt="">
+        
+        <div id="keyboard">
+            <button id="one" onclick="one()"></button>
+            <button id="two" onclick="two()"></button>
+            <button id="thsree" onclick="three()"></button>
+            <button id="four" onclick="four()"></button>
+            <button id="five" onclick="five()"></button>
+            <button id="six" onclick="six()"></button>
+            <button id="seven" onclick="seven()"></button>
+            <button id="eight" onclick="eight()"></button>
+            <button id="nine" onclick="nine()"></button>
+            <!-- Пустой блок, чтобы цифра 0 встала по центру нижнего ряда -->
+            <div class="empty"></div>
+            <button id="zero" onclick="zero()"></button>
+        </div>
+    </div>
+
+    <script>
+        const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+        const mSound = new Audio('sounds/yougotmail.mp3');
+        async function mail() {
+            keyboard.style.display = "none";
+            await delay(1500);
+            mail1.style.display = "block";
+            mSound.play.currentTime = 0;
+            mSound.play().catch(() => {});
+            
+
+
+        }
+
+        var code = "816"
+        function one() {
+            codescreen.innerHTML += "1";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+        function two() {
+            codescreen.innerHTML += "2";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+        function three() {
+            codescreen.innerHTML += "3";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+        function four() {
+            codescreen.innerHTML += "4";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+        function five() {
+            codescreen.innerHTML += "5";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+        function six() {
+            codescreen.innerHTML += "6";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+        function seven() {
+            codescreen.innerHTML += "7";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+        function eight() {
+            codescreen.innerHTML += "8";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+        function nine() {
+            codescreen.innerHTML += "9";
+            
+            if (codescreen.innerHTML === code) {
+                alert("code is true!");
+                codescreen.innerHTML = "true!"
+                mail()
+            }
+            
+            else if (codescreen.innerHTML.length >= 4) {
+                codescreen.innerHTML = ""
+                
+            }
+            
+            
+
+        }
+    </script>
+</body>
+</html>

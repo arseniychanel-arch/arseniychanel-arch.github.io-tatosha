@@ -33,10 +33,27 @@ button {
     
 }
 
-p {
+#text1 {
     color: white;
     font-family: 'fonte';
     position: absolute;
     left: 60%;
     top: 60%;
+}
+
+.text2 {
+    color: rgb(0, 0, 0);
+    font-family: 'fonte';
+    position: absolute;
+    left: 30%;
+    top: 10%;
+}
+
+#haha {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: 'fonte';
+    position: absolute;
+    left: 80%;
+    top: 5%;
 }
